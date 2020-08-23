@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="c7c14149-4e72-47dd-8f01-09171876d660" name="Default Changelist" comment="">
+    <list default="true" id="c7c14149-4e72-47dd-8f01-09171876d660" name="Default Changelist" comment="init wiki">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/How-to-build(old).md" beforeDir="false" afterPath="$PROJECT_DIR$/How-to-build(old).md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/How-to-build.md" beforeDir="false" afterPath="$PROJECT_DIR$/How-to-build.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -14,6 +16,7 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="UPDATE_TYPE" value="REBASE" />
   </component>
   <component name="ProjectId" id="1gVYKF7csLsOzTd7QTNc3BuHLiO" />
   <component name="ProjectViewState">
@@ -35,6 +38,7 @@
       <option name="presentableId" value="Default" />
       <updated>1598201162094</updated>
       <workItem from="1598201163843" duration="1612000" />
+      <workItem from="1598204529836" duration="26000" />
     </task>
     <task id="LOCAL-00001" summary="init wiki">
       <created>1598201696439</created>
@@ -63,17 +67,21 @@
     <option name="LAST_COMMIT_MESSAGE" value="init wiki" />
   </component>
   <component name="WindowStateProjectService">
-    <state x="587" y="104" key="CommitChangelistDialog2" timestamp="1598202328495">
+    <state x="647" y="338" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1598203912163">
       <screen x="0" y="23" width="1792" height="1045" />
     </state>
-    <state x="587" y="104" key="CommitChangelistDialog2/0.23.1792.1045@0.23.1792.1045" timestamp="1598202328495" />
-    <state x="610" y="269" key="Vcs.Push.Dialog.v2" timestamp="1598202444818">
+    <state x="647" y="338" key="#com.intellij.fileTypes.FileTypeChooser/0.23.1792.1045@0.23.1792.1045" timestamp="1598203912163" />
+    <state x="587" y="104" key="CommitChangelistDialog2" timestamp="1598204177495">
       <screen x="0" y="23" width="1792" height="1045" />
     </state>
-    <state x="610" y="269" key="Vcs.Push.Dialog.v2/0.23.1792.1045@0.23.1792.1045" timestamp="1598202444818" />
-    <state x="708" y="255" width="732" height="576" key="find.popup" timestamp="1598201680540">
+    <state x="587" y="104" key="CommitChangelistDialog2/0.23.1792.1045@0.23.1792.1045" timestamp="1598204177495" />
+    <state x="610" y="269" key="Vcs.Push.Dialog.v2" timestamp="1598204187658">
       <screen x="0" y="23" width="1792" height="1045" />
     </state>
-    <state x="708" y="255" width="732" height="576" key="find.popup/0.23.1792.1045@0.23.1792.1045" timestamp="1598201680540" />
+    <state x="610" y="269" key="Vcs.Push.Dialog.v2/0.23.1792.1045@0.23.1792.1045" timestamp="1598204187658" />
+    <state x="708" y="255" width="732" height="576" key="find.popup" timestamp="1598204553933">
+      <screen x="0" y="23" width="1792" height="1045" />
+    </state>
+    <state x="708" y="255" width="732" height="576" key="find.popup/0.23.1792.1045@0.23.1792.1045" timestamp="1598204553933" />
   </component>
 </project>
